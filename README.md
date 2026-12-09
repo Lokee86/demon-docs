@@ -9,6 +9,8 @@ Archivist is a deterministic documentation maintenance engine for repository-own
 
 [**Watch the Archivist demo on YouTube**](https://www.youtube.com/watch?v=bvfZl25QhnY)
 
+[**Try the two-minute Markdown memory demo**](examples/markdown-memory/README.md)
+
 [![Archivist demonstration](https://img.youtube.com/vi/bvfZl25QhnY/maxresdefault.jpg)](https://www.youtube.com/watch?v=bvfZl25QhnY)
 
 It maintains folder indexes, validates and repairs local links, reports orphan documents, supports explicit link-aware moves, manages configured codemap sections, projects codemap references back onto code folders, and records reviewable repairs while limiting ownership to explicit managed surfaces.
